@@ -1,0 +1,86 @@
+.personagens {
+  padding: 20px;
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.6;
+  color: #333;
+}
+
+/* Título principal */
+.personagens h1 {
+  font-size: 28px;
+  color: #5a9bf1;
+  margin-bottom: 15px;
+}
+
+/* Subtítulos */
+.personagens h2 {
+  font-size: 22px;
+  color: #5a9bf1;
+  margin-top: 20px;
+  margin-bottom: 10px;
+}
+
+.personagens h3 {
+  margin-top: 18px;
+  font-size: 18px;
+  color: #444;
+}
+
+/* Texto */
+.personagens p {
+  margin-bottom: 10px;
+}
+
+/* Listas */
+.personagens ul {
+  margin-left: 20px;
+  margin-bottom: 15px;
+}
+
+.personagens li {
+  margin-bottom: 8px;
+}
+
+/* Texto final em destaque */
+.personagens .final {
+  margin-top: 25px;
+  font-weight: bold;
+}
+
+/* Responsivo para tablets */
+@media (max-width: 768px) {
+  .personagens {
+    padding: 15px;
+  }
+
+  .personagens h1 {
+    font-size: 24px;
+  }
+
+  .personagens h2 {
+    font-size: 20px;
+  }
+}
+
+/* Responsivo para celulares */
+@media (max-width: 480px) {
+  .personagens {
+    padding: 10px;
+  }
+
+  .personagens h1 {
+    font-size: 20px;
+  }
+
+  .personagens h2 {
+    font-size: 18px;
+  }
+}
+
+.personagem-image {
+  width: 150px;
+  max-width: 100%;
+  height: auto;
+  margin: 10px 0 15px 0;
+  border-radius: 8px;
+}
